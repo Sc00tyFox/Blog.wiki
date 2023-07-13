@@ -1,5 +1,3 @@
-# How to Create New Post
-
 All posts by default are located in the /posts/ directory of your website's server. The contents of this directory should follow the following hierarchy:
 
 `/posts/%YEAR%/%MONTH%/%DAY%/%HOUR%_%MINUTE%.md`, where
