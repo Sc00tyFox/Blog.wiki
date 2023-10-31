@@ -6,4 +6,4 @@ Welcome to the Blog wiki!
 
 [Markdown tags](https://github.com/Sc00tFox/Blog/wiki/Markdown-Tags)
 
-[About post overflow system in feed](https://github.com/Sc00tFox/Blog/wiki/About-Post-overflow-system-in-feed)
+[About post overflow system in feed](https://github.com/Sc00tFox/Blog/wiki/About-post-overflow-system-in-feed)
