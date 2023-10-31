@@ -1,1 +1,3 @@
 Welcome to the Blog wiki!
+
+[How to create pinned post](https://github.com/Sc00tFox/Blog/wiki/Create-pinned-post)
