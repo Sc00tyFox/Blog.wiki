@@ -13,19 +13,19 @@ The engine uses Markdown markup to format text for posts on web pages. Standardi
 ## Video:  
 \!video[Title](URL or local path)  
 - Example:  
-\!video[Video example]\(/uploads/2023/07/05/hello.mp4)  
+\!video[Video example]\(/posts/2023/07/05/hello.mp4)  
 \!video[Video example]\(https://example.com/hello.mp4)  
 
 ## Audio with loop:  
 \!audio[loop](URL or local path)  
 - Example:  
-\!audio[loop]\(/uploads/2023/07/05/hello.mp3)  
+\!audio[loop]\(/posts/2023/07/05/hello.mp3)  
 \!audio[loop]\(https://example.com/hello.mp3)  
 
 ## Audio without loop:  
 \!audio[](URL or local path) 
 - Example:  
-\!audio[]\(/uploads/2023/07/05/hello.mp3)  
+\!audio[]\(/posts/2023/07/05/hello.mp3)  
 \!audio[]\(https://example.com/hello.mp3)  
 
 ## Quotes:  
@@ -35,7 +35,7 @@ The engine uses Markdown markup to format text for posts on web pages. Standardi
 ## Image:  
 \![Image name](URL or local path)  
 - Example:  
-\![Example image]\(/uploads/2023/07/05/hello.jpg)  
+\![Example image]\(/posts/2023/07/05/hello.jpg)  
 \![Example image]\(https://example.com/hello.jpg)  
 
 ## Text styles:  
